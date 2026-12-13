@@ -26,6 +26,8 @@
   <img src="design/demo.gif" width="860" alt="Claude Code documenting a real project with indoc: it scans the code, asks about readers and the logo, shows an outline for approval, writes the pages, and builds the docs site">
 </p>
 
+> **Archived.** indoc is complete and no longer maintained. It didn't find users, and I've moved my open source time to other projects. The code, releases and docs stay up as a reference: fork it if you want to build on it.
+
 Docs rot quietly. A function gets a new parameter, a route moves, and the guide that explains them keeps saying the old thing until a user hits it.
 
 **indoc ties every Markdown page to the code it describes.** Your coding agent writes the pages and cites the functions they explain. When that code changes and a page doesn't, `indoc check` fails your pull request and names the page. indoc itself never calls an AI model.
